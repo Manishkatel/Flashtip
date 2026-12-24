@@ -18,6 +18,24 @@ This repo holds both parts of FlashTip.
 
 Original backend repo: https://github.com/Manishkatel/flashtip_backend
 
+## Tech stack
+
+- **Frontend:** Next.js 16, React 19, TypeScript
+- **Extension:** Chrome Manifest V3, Phantom wallet, Solana web3.js
+- **Backend:** Node.js, Express 5, Solana web3.js on devnet
+
+## Backend API
+
+The server runs on port 3001 by default.
+
+| Method | Route | What it does |
+| --- | --- | --- |
+| GET | `/api/creator/:channelName` | Looks up a creator's wallet |
+| POST | `/api/creator` | Registers a creator |
+| POST | `/api/build-transaction` | Builds a SOL transfer for the viewer to sign |
+| POST | `/api/record-tip` | Saves a tip after it goes through |
+| GET | `/api/health` | Health check |
+
 ## Running
 
 ```bash
