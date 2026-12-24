@@ -42,3 +42,7 @@ The server runs on port 3001 by default.
 cd frontend && npm install && npm run dev
 cd backend/backend && npm install && node server.js
 ```
+
+## Credits
+
+This project was presented at Hacklytics 2026. The original reference is https://github.com/AtCloudDiwash/flashtip.
